@@ -1,7 +1,11 @@
 # Infrastructure
 
-### はじめてのOSコードリーディング
+### [データ思考アプリケーションデザイン](https://www.amazon.co.jp/dp/4873118700/ref=cm_sw_r_tw_dp_U_x_sJCDEb1WNTE63)
 
-### ソースコードで体感するネットワークの仕組み
+### [はじめてのOSコードリーディング](https://www.amazon.co.jp/dp/4774154644/ref=cm_sw_r_tw_dp_U_x_0JCDEbJXJNR1M)
 
-### Amazon Web Servicesネットワーク入門
+### [ソースコードで体感するネットワークの仕組み](https://www.amazon.co.jp/dp/4774197440/ref=cm_sw_r_tw_dp_U_x_EKCDEbS0XYAWF)
+
+### [Amazon Web Servicesネットワーク入門](https://www.amazon.co.jp/dp/4844381679/ref=cm_sw_r_tw_dp_U_x_-KCDEbNYTT4YC)
+初めてAWSを触る人には絶対オススメの本。  
+AWSのネットワークに関する基本的なことが図解されていてわかりやすい。  
