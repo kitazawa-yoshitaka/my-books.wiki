@@ -1,5 +1,7 @@
 # プログラミング言語
 
+### [TypeScriptとReact/Next.jsでつくる実践Webアプリケーション開発](https://www.amazon.co.jp/dp/4297129167)
+
 ### Goプログラミング実践入門
 
 ### Kotlin Webアプリケーション
