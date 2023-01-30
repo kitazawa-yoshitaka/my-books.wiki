@@ -2,5 +2,6 @@
 * [プログラミング](https://github.com/kitazawa-yoshitaka/my-books/wiki/programming)
 * [戦略](https://github.com/kitazawa-yoshitaka/my-books/wiki/strategy)
 * [インフラストラクチャ](https://github.com/kitazawa-yoshitaka/my-books/wiki/Infrastructure)
+* [デザイン](https://github.com/kitazawa-yoshitaka/my-books/wiki/Design)
 * [機械学習](https://github.com/kitazawa-yoshitaka/my-books/wiki/machine-learning)
 * [その他](https://github.com/kitazawa-yoshitaka/my-books/wiki/others)
