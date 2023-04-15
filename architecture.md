@@ -1,6 +1,7 @@
 # アーキテクチャ
 
 ### [進化的アーキテクチャ](https://www.amazon.co.jp/dp/4873118565/)
+<img src="https://m.media-amazon.com/images/I/81UZnT0y5rL.jpg" width="150px">  
 
 #### 適応度関数の特定
 チームはシステムの全体的なアーキテクチャ上の関心事を把握する初期作業の一環として適応度関数を特定すべきだ。  
@@ -21,23 +22,33 @@
 マイクロサービスではサービステンプレートを使って、監視/ロギング/認証認可などの一部の関心事を統一する。
 
 ### [分散システムデザインパターン](https://www.amazon.co.jp/dp/4873118751/ref=cm_sw_r_tw_dp_U_x_Gt14DbAN59909)
+<img src="https://m.media-amazon.com/images/I/71IvY-IYjtL.jpg" width="150px">  
+
 コンテナをベースにした分散システムのパターンを記した書籍。  
 基本的なサイドカーのパターンの説明から、ロードバランシングやシャーディング、イベント駆動バッチ処理まで実践的な分散システムのデザインパターンを学ぶことができる。  
 
 ### [入門 監視](https://www.amazon.co.jp/dp/4873118646/ref=cm_sw_r_tw_dp_U_x_tQ8ZCbVVRHNH0)
+<img src="https://m.media-amazon.com/images/I/717RVYd6SEL.jpg" width="150px">  
+
 2019年の時代に合った監視のデザインパターンを記した書籍。  
 監視系のSaaSサービスはお手軽に入れられるので、入れてないならまず入れよう。  
 アラートは「誰かを叩き起こすためのアラート」と「FYIとしてのアラート」を明確に分けて設計しよう。  
 
-### [Web API The Good Parts](https://www.amazon.co.jp/dp/4873116864/ref=cm_sw_r_tw_dp_U_x_-4XKCbZHTFNQH)
+### [Web API The Good Parts](https://www.amazon.co.jp/dp/4873116864/)
+<img src="https://m.media-amazon.com/images/I/91iQh271SHL.jpg" width="150px"> 
+
 要点がしっかりまとめられていてわかりやすい。  
 REST APIを作成するベストプラクティスがまとまっている。（初版は2014年。）
 
-### [エリック・エヴァンスのドメイン駆動設計](https://www.amazon.co.jp/dp/4798121967/ref=cm_sw_r_tw_dp_U_x_BjqFCb2YTKH76 )
+### [エリック・エヴァンスのドメイン駆動設計](https://www.amazon.co.jp/dp/4798121967/)
+<img src="https://m.media-amazon.com/images/I/51f7WXHJYCL.jpg" width="150px"> 
+
 ムズイ。  
 先にもちこちゃんの大冒険や実践ドメイン駆動設計を呼んでおいた方が良い。
 
-### [実践ドメイン駆動設計](https://www.amazon.co.jp/dp/479813161X/ref=cm_sw_r_tw_dp_U_x_2iqFCb6CJZZTY )
+### [実践ドメイン駆動設計](https://www.amazon.co.jp/dp/479813161X/)
+<img src="https://m.media-amazon.com/images/I/91aTKucFSKL.jpg" width="150px"> 
+
 エリック・エヴァンスのドメイン駆動設計に比べればわかりやすい。  
 DDDの全容を網羅していると思う。
 
