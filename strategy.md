@@ -1,4 +1,11 @@
 # 戦略
+### [急成長を導くマネージャーの型](https://www.amazon.co.jp/dp/4297123851/)
+<img src="https://m.media-amazon.com/images/I/81DrB-JfGuL.jpg" width="150px">  
+
+著者のマネージャーとしての失敗談を交えて、どう考えて、何を改善したらうまくいったのか、「マネージャーの型」を定義している良書。  
+マネージャーは経験やセンスではなく、型にはめて実践してくことでできるようになる。  
+マネージャーは組織を作って、組織を成長させることで成果を生み出すための支援をする役割を持っている。  
+
 ### [解像度を上げる -- 曖昧な思考を明晰にする「深さ・広さ・構造・時間」の４視点と行動法](https://www.amazon.co.jp/dp/4862763189/)
 <img src="https://m.media-amazon.com/images/I/71UYvO+FFQL.jpg" width="150px">  
   
