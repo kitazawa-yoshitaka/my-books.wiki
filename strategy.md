@@ -1,4 +1,15 @@
 # 戦略
+### [99％の人がしていないたった１％のリーダーのコツ](https://www.amazon.co.jp/dp/4799328778)
+<img src="https://m.media-amazon.com/images/I/71vrRdqrbuL._SL1500_.jpg" width="150px">  
+
+リーダーのノウハウ集。
+リーダーは性善説に基づき人をやる気にさせる仕事、マネージャーは性悪説に基づき人を管理する仕事。
+1. リーダーは理想を掲げる
+1. その理想を信じて疑わない
+1. 一方で現実を受け入れる究極の現実主義者
+1. 最終的に目標を達成する
+
+
 ### [みんな違う。 それでも、チームで仕事を進めるために大切なこと](https://www.amazon.co.jp/dp/4799328964)
 <img src="https://m.media-amazon.com/images/I/71ik4R0l7EL._SL1500_.jpg" width="150px">  
 
