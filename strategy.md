@@ -1,4 +1,11 @@
 # 戦略
+### [THINK BIGGER 「最高の発想」を生む方法](https://www.amazon.co.jp/dp/491006334X/)
+<img src="https://m.media-amazon.com/images/I/71llK6BwU6L._SL1500_.jpg" width="150px">  
+
+人間が把握できる項目は7個プラスマイナス2個。  
+これ以上の選択肢があると正しいジャッジができなくなる。  
+
+
 ### [99％の人がしていないたった１％のリーダーのコツ](https://www.amazon.co.jp/dp/4799328778)
 <img src="https://m.media-amazon.com/images/I/71vrRdqrbuL._SL1500_.jpg" width="150px">  
 
