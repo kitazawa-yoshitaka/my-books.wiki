@@ -1,4 +1,11 @@
 # 戦略
+### [ソフトウェア開発現場の「失敗」集めてみた。](https://www.amazon.co.jp/dp/4798185183/)
+<img src="https://m.media-amazon.com/images/I/71wSM9iN0mL._SL1500_.jpg" width="150px">  
+
+ソフトウェア開発におけるよくある失敗事例を工程別にわかりやすくまとめた良書。  
+自分自身が踏んだ失敗や、回避できた失敗、たまたま巻き込まれなかったものなど、現場の「あるある」がわかりやすく、面白くまとまっている。  
+本を読むことで自身の振り返りにも役立った。  
+
 ### [測りすぎ なぜパフォーマンス評価は失敗するのか](https://www.amazon.co.jp/dp/4622087936)
 <img src="https://m.media-amazon.com/images/I/61caihv951L._SL1500_.jpg" width="150px">  
 
