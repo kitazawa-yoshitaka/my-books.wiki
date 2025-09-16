@@ -1,5 +1,5 @@
 # プログラミング言語
-###[良いコード/悪いコードで学ぶ設計入門](https://www.amazon.co.jp/dp/4297127830)
+### [良いコード/悪いコードで学ぶ設計入門](https://www.amazon.co.jp/dp/4297127830)
 
 ### [TypeScriptとReact/Next.jsでつくる実践Webアプリケーション開発](https://www.amazon.co.jp/dp/4297129167)
 
