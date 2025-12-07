@@ -1,4 +1,12 @@
 # 戦略
+### [エンジニアリング統括責任者の手引](https://www.amazon.co.jp/dp/4814401140)
+<img src="https://m.media-amazon.com/images/I/81isIjU0fmL._SL1500_.jpg" width="150px">  
+事業部長やCTOなど複数のエンジニアリング組織を統括する立場に立った書籍。  
+20-40ルール: 最低でも20分は自力で取り組み、40分を超える前には助けを求めるというルール。  
+意思決定のフレームワーク：「会社、チーム、自分自身」  
+「検証を伴う信頼」→ まず信頼し、行動する前に調査するアプローチ。  
+盲目的な信頼や不介入はNG。  
+
 ### [ソフトウェア開発現場の「失敗」集めてみた。](https://www.amazon.co.jp/dp/4798185183/)
 <img src="https://m.media-amazon.com/images/I/71wSM9iN0mL._SL1500_.jpg" width="150px">  
 
