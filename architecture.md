@@ -1,7 +1,8 @@
 # アーキテクチャ
 
-### [分散システムのためのデザインパターン](https://www.amazon.co.jp/dp/B0FHRFFPNH)
+### [分散システムのためのデザインパターン](https://www.amazon.co.jp/dp/B0FHRFFPNH)  
 <img src="https://m.media-amazon.com/images/I/61EDeaEWlML._SL1500_.jpg" width="150px">  
+
 データまわりを中心とした複数のデザインパターンが、実装可能なレベル（Java）まで落とし込まれて紹介されている。  
 実際に実装をする際には非常に参考になりそう。  
 
