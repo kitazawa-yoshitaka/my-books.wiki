@@ -1,4 +1,10 @@
 # 戦略
+### [開発者とアーキテクトのためのコミュニケーションガイド](https://www.amazon.co.jp/dp/4814401051/)
+<img src="https://m.media-amazon.com/images/I/81lD5i9Gi-L._SL1500_.jpg" width="150px">  
+
+UMLといった具体的な情報共有手法から、抽象的な話まで、コミュニケーションに関して記載された書籍。  
+普段から意識していることが多かったが、改めて体系的に俯瞰することができた。
+
 ### [エンジニアリング統括責任者の手引](https://www.amazon.co.jp/dp/4814401140)
 <img src="https://m.media-amazon.com/images/I/81isIjU0fmL._SL1500_.jpg" width="150px">  
 
