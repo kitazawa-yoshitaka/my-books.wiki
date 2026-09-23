@@ -1,5 +1,17 @@
 # アーキテクチャ
 
+### [アーキテクチャモダナイゼーション 組織とビジネスの未来を設計する](https://www.amazon.co.jp/dp/4798194077)  
+<img src="https://m.media-amazon.com/images/I/91bCSkhz5LL._SL1500_.jpg" width="150px">  
+
+モダナイゼーションを進める上での組織作りとマネジメントについて学べる書籍。  
+モダナイゼーションの5つの価値  
+- Value（価値）：収益や顧客リテンションなどのビジネス成果
+- Better（より良く）：品質の向上、効率性向上
+- Sooner（より早く）：学習コストを減らし価値を早く得られるようにする敏捷性。
+- Safer（より安全に）：ガバナンス、リスク、セキュリティ、コンプライアンス
+- Happier（より幸せに）：従業員が職場で幸せになるほど、関係者の生活の向上を表す。
+
+
 ### [分散システムのためのデザインパターン](https://www.amazon.co.jp/dp/B0FHRFFPNH)  
 <img src="https://m.media-amazon.com/images/I/61EDeaEWlML._SL1500_.jpg" width="150px">  
 
